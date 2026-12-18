@@ -1,0 +1,20 @@
+{"text": "Hi, my name is Noah Sharma. You can reach me at noah.sharma95@example.com or 482-450-4657.", "planted": [["PERSON_NAME", "Noah Sharma"], ["EMAIL", "noah.sharma95@example.com"], ["PHONE", "482-450-4657"]]}
+{"text": "Dear Raj Haddad, your card 4965-3287-1012-2698 was charged. Questions? raj.haddad27@example.com", "planted": [["PERSON_NAME", "Raj Haddad"], ["EMAIL", "raj.haddad27@example.com"], ["CREDIT_CARD", "4965-3287-1012-2698"]]}
+{"text": "Account holder Priya Dubois, SSN 261-68-1053, date of birth 2001-12-09.", "planted": [["PERSON_NAME", "Priya Dubois"], ["SSN", "261-68-1053"], ["DATE_OF_BIRTH", "2001-12-09"]]}
+{"text": "Login from 61.72.172.125 failed; API key sk-n8i4p40mgg1w103dgdzvgpmm was revoked. Contact omar.larsen29@example.com.", "planted": [["EMAIL", "omar.larsen29@example.com"], ["IP_ADDRESS", "61.72.172.125"], ["API_KEY", "sk-n8i4p40mgg1w103dgdzvgpmm"]]}
+{"text": "Mr. Novak called from 493-633-8973 about order 5345-3170-6718-2127.", "planted": [["PERSON_NAME", "Novak"], ["PHONE", "493-633-8973"]]}
+{"text": "Release v9.13.9 shipped; build 458.542.466.481 passed. No user data here.", "planted": []}
+{"text": "Meeting on 11/28/2026 at 10:30. Room 421 is booked for the team.", "planted": []}
+{"text": "Dr. Khan emailed noah.khan39@example.com; callback number is 720-516-7691.", "planted": [["PERSON_NAME", "Khan"], ["EMAIL", "noah.khan39@example.com"], ["PHONE", "720-516-7691"]]}
+{"text": "Reach me at omar.patel59 at example dot com any time.", "planted": [["EMAIL", "omar.patel59 at example dot com"]]}
+{"text": "Priya Chen submitted the ticket yesterday about billing.", "planted": [["PERSON_NAME", "Priya Chen"]]}
+{"text": "SSN on file: 177 85 4978. Please verify.", "planted": [["SSN", "177 85 4978"]]}
+{"text": "Call 288.447.7658 or write to ava.rossi25@example.com.", "planted": [["EMAIL", "ava.rossi25@example.com"], ["PHONE", "288.447.7658"]]}
+{"text": "Hi, my name is Zoe Dubois. You can reach me at zoe.dubois97@example.com or 703-305-1200.", "planted": [["PERSON_NAME", "Zoe Dubois"], ["EMAIL", "zoe.dubois97@example.com"], ["PHONE", "703-305-1200"]]}
+{"text": "Dear Omar Dubois, your card 4429-6717-5655-1258 was charged. Questions? omar.dubois20@example.com", "planted": [["PERSON_NAME", "Omar Dubois"], ["EMAIL", "omar.dubois20@example.com"], ["CREDIT_CARD", "4429-6717-5655-1258"]]}
+{"text": "Account holder Ivy Rossi, SSN 523-16-4073, date of birth 1988-06-20.", "planted": [["PERSON_NAME", "Ivy Rossi"], ["SSN", "523-16-4073"], ["DATE_OF_BIRTH", "1988-06-20"]]}
+{"text": "Login from 223.49.252.179 failed; API key sk-pyo0cu4yyj5ci6vg2g73aj0j was revoked. Contact leo.kim58@example.com.", "planted": [["EMAIL", "leo.kim58@example.com"], ["IP_ADDRESS", "223.49.252.179"], ["API_KEY", "sk-pyo0cu4yyj5ci6vg2g73aj0j"]]}
+{"text": "Mr. Sharma called from 258-500-6873 about order 5497-1132-1803-9138.", "planted": [["PERSON_NAME", "Sharma"], ["PHONE", "258-500-6873"]]}
+{"text": "Release v8.9.6 shipped; build 419.443.346.338 passed. No user data here.", "planted": []}
+{"text": "Meeting on 01/12/2026 at 10:30. Room 421 is booked for the team.", "planted": []}
+{"text": "Dr. Larsen emailed omar.larsen42@example.com; callback number is 217-378-5347.", "planted": [["PERSON_NAME", "Larsen"], ["EMAIL", "omar.larsen42@example.com"], ["PHONE", "217-378-5347"]]}

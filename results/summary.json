@@ -1,0 +1,108 @@
+{
+  "docs": 600,
+  "planted_spans": 1100,
+  "overall": {
+    "tp": 950,
+    "fp": 0,
+    "fn": 150,
+    "precision_recall_f1": [
+      1.0,
+      0.8636,
+      0.9268
+    ]
+  },
+  "per_kind": {
+    "API_KEY": {
+      "tp": 50,
+      "fp": 0,
+      "fn": 0,
+      "precision_recall_f1": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "CREDIT_CARD": {
+      "tp": 50,
+      "fp": 0,
+      "fn": 0,
+      "precision_recall_f1": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "DATE_OF_BIRTH": {
+      "tp": 50,
+      "fp": 0,
+      "fn": 0,
+      "precision_recall_f1": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "EMAIL": {
+      "tp": 250,
+      "fp": 0,
+      "fn": 50,
+      "precision_recall_f1": [
+        1.0,
+        0.8333,
+        0.9091
+      ]
+    },
+    "IP_ADDRESS": {
+      "tp": 50,
+      "fp": 0,
+      "fn": 0,
+      "precision_recall_f1": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "PERSON_NAME": {
+      "tp": 250,
+      "fp": 0,
+      "fn": 50,
+      "precision_recall_f1": [
+        1.0,
+        0.8333,
+        0.9091
+      ]
+    },
+    "PHONE": {
+      "tp": 200,
+      "fp": 0,
+      "fn": 0,
+      "precision_recall_f1": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "SSN": {
+      "tp": 50,
+      "fp": 0,
+      "fn": 50,
+      "precision_recall_f1": [
+        1.0,
+        0.5,
+        0.6667
+      ]
+    }
+  },
+  "leaked_planted_values_by_strategy": {
+    "mask": 150,
+    "hash": 150,
+    "tokenize": 150
+  },
+  "tokenize_round_trip_ok": true,
+  "example": {
+    "before": "Hi, my name is Noah Sharma. You can reach me at noah.sharma95@example.com or 482-450-4657.",
+    "mask": "Hi, my name is [PERSON_NAME]. You can reach me at [EMAIL] or [PHONE].",
+    "hash": "Hi, my name is [PERSON_NAME:79d57ea4]. You can reach me at [EMAIL:8cbe7982] or [PHONE:7b03439d].",
+    "tokenize": "Hi, my name is <PERSON_NAME_1>. You can reach me at <EMAIL_1> or <PHONE_1>."
+  }
+}
